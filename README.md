@@ -53,4 +53,4 @@ A comprehensive school management system built with PHP, MySQL, HTML, CSS, and J
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/maluti-primary-school.git
+git clone https://github.com/tahleho3968/maluti-primary-school.git
