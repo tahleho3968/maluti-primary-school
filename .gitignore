@@ -1,0 +1,31 @@
+# Sensitive files
+includes/config.php
+setup.php
+setup.php.bak
+
+# Vendor dependencies (should be recreated via composer)
+vendor/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+error_log
+
+# IDE files
+.vscode/
+.idea/
+
+# Backup files
+*.bak
+*.backup
+*.sql
+
+# Session files
+sess_*
+
+# Temporary files
+*.tmp
+*.cache

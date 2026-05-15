@@ -1,0 +1,16 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# PHP files
+*.php text eol=lf
+
+# CSS, JS, HTML
+*.css text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+
+# Images
+*.jpg binary
+*.png binary
+*.gif binary
+*.mp4 binary
